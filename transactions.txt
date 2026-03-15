@@ -1,0 +1,187 @@
+Time: 2026-03-10 22:01:53
+Items: Dinner - $12.5, Dinner - $12.5, Dinner - $12.5, Dessert - $6.0, Dessert - $6.0, Drinks - $3.25, 
+Total: $52.75, Cash: $100.00, Change: $47.25
+------------------------
+Time: 2026-03-10 22:02:07
+Items: 
+Total: $0.00, Cash: $0.00, Change: $0.00
+------------------------
+Time: 2026-03-10 22:02:08
+Items: 
+Total: $0.00, Cash: $0.00, Change: $0.00
+------------------------
+Time: 2026-03-10 22:02:26
+Items: Dinner - $12.5, Dessert - $6.0, Drinks - $3.25, Dessert - $6.0, Dessert - $6.0, Dessert - $6.0, 
+Total: $39.75, Cash: $100.00, Change: $60.25
+------------------------
+=================================
+TRANSACTION TIME: 2026-03-10 22:09:34
+ITEMS: Burger - $8.5, Pizza - $12.0, Salad - $6.5, Cookie - $2.0, Coke - $2.5, 
+TOTAL: $31.50, CASH: $100.00, CHANGE: $68.50
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-10 22:12:18
+ITEMS: Pizza - $12.0, 
+TOTAL: $12.00, CASH: $20.00, CHANGE: $8.00
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-10 22:18:13
+ITEMS: Burger - $8.5, Pizza - $12.0, Salad - $6.5, Cookie - $2.0, Coke - $2.5, 
+TOTAL: $31.50, CASH: $200.00, CHANGE: $168.50
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-10 22:46:18
+ITEMS: Burger - $8.5, Pizza - $12.0, Salad - $6.5, Hotdog - $3.5, Bagel - $4.0, Cake - $5.5, Juice - $3.0, 
+TOTAL: $43.00, CASH: $0.00, CHANGE: $0.00
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-10 22:46:32
+ITEMS: Burger - $8.5, Pizza - $12.0, Salad - $6.5, Hotdog - $3.5, Bagel - $4.0, Cake - $5.5, Juice - $3.0, 
+TOTAL: $43.00, CASH: $50.00, CHANGE: $7.00
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-10 22:50:15
+ITEMS: Pizza - $12.0, Salad - $6.5, Hotdog - $3.5, Cake - $5.5, Juice - $3.0, 
+TOTAL: $30.50, CASH: $50.00, CHANGE: $19.50
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-11 10:16:33
+ITEMS: Burger - $8.5, Pizza - $12.0, Salad - $6.5, Hotdog - $3.5, Bagel - $4.0, Cake - $5.5, Juice - $3.0, 
+TOTAL: $43.00, CASH: $45.00, CHANGE: $2.00
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-11 17:10:18
+ITEMS: Roti Bowl - $12.00, Tandoori Bowl - $12.00, Veggie Bowl - $8.00, Chocolate Cake - $5.50, Juice - $3.0, 
+SUBTOTAL: $40.50
+TAX: $3.24
+TOTAL: $43.74, CASH: $50.00, CHANGE: $6.26
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-11 17:17:57
+ITEMS: Roti Bowl - $12.00, Tandoori Bowl - $12.00, Ice Cream - $3.50, Juice - $3.0, 
+SUBTOTAL: $30.50
+TAX: $2.44
+TOTAL: $32.94, CASH: $40.00, CHANGE: $7.06
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-11 18:02:20
+ITEMS: Roti Bowl - $12.00, Tandoori Bowl - $12.00, Veggie Bowl - $8.00, Ice Cream - $3.50, Juice - $3.0, Greek Salad - $7.50, Caesar Salad - $8.00, Fruit Salad - $6.50, Chicken Sandwich - $9.00, Veggie Sandwich - $7.50, Club Sandwich - $10.00, 
+SUBTOTAL: $87.00
+TAX: $6.96
+TOTAL: $93.96, CASH: $100.00, CHANGE: $6.04
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-11 18:29:09
+ITEMS: Roti Bowl - $12.00, Tandoori Bowl - $12.00, Veggie Bowl - $8.00, Cookie - $2.00, Juice - $3.0, Greek Salad - $7.50, Caesar Salad - $8.00, Fruit Salad - $6.50, Chicken Sandwich - $9.00, Veggie Sandwich - $7.50, Club Sandwich - $10.00, 
+SUBTOTAL: $85.50
+TAX: $6.84
+TOTAL: $92.34, CASH: $100.00, CHANGE: $7.66
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-11 18:29:13
+ITEMS: Roti Bowl - $12.00, Tandoori Bowl - $12.00, Veggie Bowl - $8.00, Cookie - $2.00, Juice - $3.0, Greek Salad - $7.50, Caesar Salad - $8.00, Fruit Salad - $6.50, Chicken Sandwich - $9.00, Veggie Sandwich - $7.50, Club Sandwich - $10.00, 
+SUBTOTAL: $85.50
+TAX: $6.84
+TOTAL: $92.34, CASH: $100.00, CHANGE: $7.66
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-11 21:56:22
+ITEMS: Greek Salad - $7.50, 
+SUBTOTAL: $7.50
+TAX: $0.60
+TOTAL: $8.10, CASH: $10.00, CHANGE: $1.90
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-12 10:36:02
+ITEMS: Roti Bowl - $12.00, Tandoori Bowl - $12.00, Veggie Bowl - $8.00, Chocolate Cake - $5.50, 
+SUBTOTAL: $37.50
+TAX: $3.00
+TOTAL: $40.50, CASH: $123.00, CHANGE: $82.50
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-12 10:39:18
+ITEMS: Roti Bowl - $12.00, Tandoori Bowl - $12.00, Veggie Bowl - $8.00, Chocolate Cake - $5.50, 
+SUBTOTAL: $37.50
+TAX: $3.00
+TOTAL: $40.50, CASH: $123.00, CHANGE: $82.50
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-12 10:55:40
+ITEMS: Roti Bowl - $12.00, Tandoori Bowl - $12.00, Veggie Bowl - $8.00, Ice Cream - $3.50, Coke - $2.5, 
+SUBTOTAL: $38.00
+TAX: $3.04
+TOTAL: $41.04, CASH: $50.00, CHANGE: $8.96
+=================================
+
+=================================
+TRANSACTION TIME: 2026-03-12 10:56:07
+ITEMS: Roti Bowl - $12.00, Tandoori Bowl - $12.00, Veggie Bowl - $8.00, Ice Cream - $3.50, Coke - $2.5, 
+SUBTOTAL: $38.00
+TAX: $3.04
+TOTAL: $41.04, CASH: $50.00, CHANGE: $8.96
+=================================
+
+TIME: 2026-03-14 17:14:39
+ITEMS: [Roti Bowl - R12.00, Tandoori Bowl - R12.00, Veggie Bowl - R8.00, Ice Cream - R3.50, Coffee - R2.00]
+TOTAL: R40.50 | CASH: R100.00 | CHANGE: R59.50
+------------------------
+TIME: 2026-03-14 17:21:42
+ITEMS: Roti Bowl - R12.00, Tandoori Bowl - R12.00, Veggie Bowl - R8.00, Cookie - R2.00, Coffee - R2.00, 
+SUBTOTAL: R36.00, TAX: R2.88, TOTAL: R38.88
+CASH: R50.00, CHANGE: R11.12
+------------------------
+TIME: 2026-03-14 18:01:44
+ITEMS: Roti Bowl - R12.00, 
+SUBTOTAL: R12.00, TAX: R0.96, TOTAL: R12.96
+CASH: R20.00, CHANGE: R7.04
+------------------------
+TIME: 2026-03-14 20:11:09
+ITEMS: Pap, Chakalaka & Grilled Chicken - R50.00, Rice, Coleslaw and Beef stew - R65.00, Bread and Bean Soup - R15.00, Malva Pudding - R50.00, Douwe Egberts Coffee - R2.00, 
+SUBTOTAL: R182.00, TAX: R14.56, TOTAL: R196.56
+CASH: R200.00, CHANGE: R3.44
+------------------------
+TIME: 2026-03-14 20:13:23
+ITEMS: Rice, Coleslaw and Beef stew - R65.00, Chocolate Cake Slice - R15.50, Douwe Egberts Coffee - R38.00, 
+SUBTOTAL: R118.50, TAX: R9.48, TOTAL: R127.98
+CASH: R200.00, CHANGE: R72.02
+------------------------
+TIME: 2026-03-15 19:05:58
+ITEMS: Pap, Chakalaka & Grilled Chicken - R50.00, Ice Cream (2 scoops)- R23.00, Douwe Egberts Coffee - R38.00, 
+SUBTOTAL: R111.00, TAX: R8.88, TOTAL: R119.88
+CASH: R120.00, CHANGE: R0.12
+------------------------
+TIME: 2026-03-15 21:25:39
+ITEMS: 
+SUBTOTAL: R0.00, TAX: R0.00, TOTAL: R0.00
+CASH: R0.00, CHANGE: R0.00
+------------------------
+TIME: 2026-03-15 22:36:00
+ITEMS: Pap, Chakalaka & Grilled Chicken - R50.00, Malva Pudding - R50.00, Douwe Egberts Coffee - R38.00, 
+SUBTOTAL: R138.00, TAX: R11.04, TOTAL: R149.04
+CASH: R200.00, CHANGE: R50.96
+------------------------
+TIME: 2026-03-15 22:39:22
+ITEMS: Pap, Chakalaka & Grilled Chicken - R50.00, Ice Cream (2 scoops)- R23.00, Douwe Egberts Coffee - R38.00, 
+SUBTOTAL: R111.00, TAX: R8.88, TOTAL: R119.88
+CASH: R150.00, CHANGE: R30.12
+------------------------
+TIME: 2026-03-15 22:45:01
+ITEMS: Pap, Chakalaka & Grilled Chicken - R50.00, Rice, Coleslaw and Beef stew - R65.00, Chocolate Cake Slice - R25.50, Douwe Egberts Coffee - R38.00, 
+SUBTOTAL: R178.50, TAX: R14.28, TOTAL: R192.78
+CASH: R200.00, CHANGE: R7.22
+------------------------
